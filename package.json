@@ -1,0 +1,33 @@
+{
+  "name": "firsttrywithytb",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "pretest": "npx ts-node src/test/helper/report/init.ts",
+    "__comment": "pretest script aakkiyale test run cheyyan munpu test-results folder create cheyyum, athu empty akkum",
+    "___comment": "ivide ENV kodukkunnathinanusarichu aa environmentil run cheyyum",
+    "test": "cross-env ENV=staging cucumber-js || exit 0",
+    "comment": "ithu test script aakkiyale cucumber-js run cheyyum,  Test Fail ayalum  report generate cheyyan anu || true ithu nalkunnath ",
+    "posttest": "npx ts-node src/test/helper/report/report.ts",
+    "_comment": "npm run report onnum kodukkathe test kazhinja udane automatically run aakum",
+    "test:failed": "cucumber-js -p rerun @rerun.txt",
+    "comment2": "ithu failed test matram run cheyyan anu,-p=profile,rerun=cucumber nammal undakkiaya profile name"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.9.0",
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.8.0",
+    "cross-env": "^10.1.0",
+    "dotenv": "^17.4.2",
+    "fs-extra": "^11.3.5",
+    "multiple-cucumber-html-reporter": "^3.10.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3",
+    "winston": "^3.19.0"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "types": ["node"],
+    "typeRoots": [
+      "./node_modules/@types",
+      "src/test/helper/types"
+    ],
+    "target": "ES6",
+    "module": "commonjs",
+    "strict": false,
+    "esModuleInterop": true,
+    "resolveJsonModule": true
+  }
+}

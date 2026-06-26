@@ -1,0 +1,71 @@
+{
+  "default": {
+
+    
+
+      "comment": "ithu koduthal aa tagil ullathu work cheyyum:- 'tags':'@test1' ",
+    
+
+        "formatOptions":{
+        "___comment": "ithu snipet generate cheyyumbo async-await use cheyyan paranju kodukkan",
+        "snippetInterface": "async-await"
+    },
+
+    "paths": ["src/test/features/*.feature"],
+    "___comment": "ithu feature file nte location paranju kodukkan",
+    "require": ["src/test/steps/*.ts",
+  "src/test/fixtures/hooks.ts"],
+    "__comment": "ithu step definition file nte location paranju kodukkan",
+    "requireModule": ["ts-node/register"],
+    "_comment": "ithu TS import statement error solve cheyyan",
+
+    "format": [
+      "progress-bar",
+      "html:test-results/cucumber-report.html",
+      "json:test-results/cucumber-report.json",
+      "rerun:@rerun.txt"
+       ],     
+      
+"______comment":"progress-bar upayogikumbol test execution status command line-il kaanikkum, html report generate cheyyan use cheyyunnath[Not NB]",    
+"_____comment":"test result visual report generate cheyyan use cheyyunnath.html → report type, cucumber-report → report name",
+
+
+    "parallel": 2,
+"_______comment":"parallel:2 enna kodukkumbol 2 thread-il test run cheyyum, ithu test execution time kurakkan upayogikkum, system resources anusarichu thread number adjust cheyyuka",
+    "publishQuiet": true,
+    "dryRun": false,
+    "____comment": "ithu false aakkiyale actual test run cheyyum, true aakkiyal snipet generate cheyyum, test run cheyyilla"
+  },
+
+
+
+  
+  "rerun": {
+    "formatOptions":{
+        "___comment": "ithu snipet generate cheyyumbo async-await use cheyyan paranju kodukkan",
+        "snippetInterface": "async-await"
+    },
+    "require": ["src/test/steps/*.ts",
+  "src/test/fixtures/hooks.ts"],
+    "__comment": "ithu step definition file nte location paranju kodukkan",
+    "requireModule": ["ts-node/register"],
+    "_comment": "ithu TS import statement error solve cheyyan",
+
+    "format": [
+      "progress-bar",
+      "html:test-results/cucumber-report.html",
+      "json:test-results/cucumber-report.json",
+      "rerun:@rerun.txt"
+       ],
+
+       "parallel": 2,
+      
+"______comment":"progress-bar upayogikumbol test execution status command line-il kaanikkum, html report generate cheyyan use cheyyunnath[Not NB]",    
+"_____comment":"test result visual report generate cheyyan use cheyyunnath.html → report type, cucumber-report → report name",
+
+    "publishQuiet": true,
+    "dryRun": false,
+    "____comment": "ithu false aakkiyale actual test run cheyyum, true aakkiyal snipet generate cheyyum, test run cheyyilla"
+  }
+  
+}
