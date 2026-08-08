@@ -88,3 +88,18 @@ Page Object Model-le main principle ithanu: locators encapsulate cheyyണam, ste
 
 Locators page class-inakathu thanne use cheyyണam
 Step definition method calls mathram cheyyണam — e.g. await pageFixture.cartPage.navigateToCart();
+/////////////////////////////////////////////////////
+
+
+clone cheyyuka
+npx playwright test
+
+appol enthengilum kuzhappam undengil parayum..
+
+node js > 20 version mathrame playwright support cheyyu.
+
+npm install 
+
+npx playwright install
+
+//////////////////////////////////////////////////////
